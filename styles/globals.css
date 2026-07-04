@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Courier+Prime&display=swap");
+
+:root {
+  --primary: #9a1b1b;
+  --primary-dark: #6f1212;
+  --primary-light: #c23b3b;
+  --gold: #d4a94c;
+  --gold-light: #f0d99b;
+  --bg: #f6f1e7;
+  --bg-soft: #fbf8f2;
+  --ink: #2b2320;
+  --muted: #8a7c6f;
+  --success: #2f9e44;
+  --danger: #d9364a;
+  --card-shadow: 0 10px 30px rgba(80, 40, 20, 0.12);
+  --card-shadow-hover: 0 16px 40px rgba(80, 40, 20, 0.2);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg)
+    radial-gradient(circle at 20% 20%, rgba(212, 169, 76, 0.08), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(154, 27, 27, 0.06), transparent 45%);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  color: var(--primary-dark);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.page-fade {
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

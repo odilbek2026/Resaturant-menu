@@ -1,0 +1,139 @@
+.receipt {
+  position: relative;
+  width: 300px;
+  max-width: 90vw;
+  margin: 0 auto;
+  background: #fffdf7;
+  box-shadow: 0 20px 45px rgba(40, 20, 10, 0.35);
+  font-family: "Courier Prime", "Courier New", monospace;
+  color: #2b2320;
+  user-select: none;
+}
+
+.draggable {
+  cursor: grab;
+  transition: transform 0.15s ease;
+}
+
+.draggable:active {
+  cursor: grabbing;
+  transform: scale(1.03) rotate(-1deg);
+}
+
+.zigzagTop,
+.zigzagBottom {
+  height: 12px;
+  width: 100%;
+  background-image: linear-gradient(-45deg, var(--bg) 6px, transparent 0),
+    linear-gradient(45deg, var(--bg) 6px, transparent 0);
+  background-size: 12px 12px;
+  background-repeat: repeat-x;
+}
+
+.zigzagTop {
+  background-position: left top;
+  transform: rotate(180deg);
+}
+
+.zigzagBottom {
+  background-position: left bottom;
+}
+
+.body {
+  padding: 18px 20px 14px;
+}
+
+.closeBtn {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 5;
+}
+
+.receiptHeader {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.receiptHeader h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  color: var(--primary-dark);
+}
+
+.tableName {
+  margin: 4px 0 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.date {
+  margin: 2px 0 0;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.divider {
+  border-top: 1px dashed #b8ac96;
+  margin: 10px 0;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.85rem;
+}
+
+.itemName {
+  flex: 1;
+}
+
+.itemPrice {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  margin-top: 4px;
+}
+
+.thanks {
+  text-align: center;
+  font-size: 0.78rem;
+  margin: 14px 0 0;
+  color: var(--muted);
+}
+
+.dragHint {
+  text-align: center;
+  font-size: 0.72rem;
+  margin: 8px 0 0;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}

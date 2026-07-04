@@ -1,0 +1,259 @@
+.pageHeader {
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.tableSelector {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  background: var(--bg-soft);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--card-shadow);
+}
+
+.selectorLabel {
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.tableButtons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tableBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--gold);
+  color: var(--primary-dark);
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.tableBtn:hover {
+  background: var(--gold-light);
+}
+
+.tableBtnActive {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.categoryBtn {
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #e6dabf;
+  font-weight: 600;
+  color: var(--muted);
+  transition: all 0.2s ease;
+}
+
+.categoryBtn:hover {
+  border-color: var(--gold);
+}
+
+.categoryActive {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--bg-soft);
+  border-radius: var(--radius-md);
+  padding: 18px 14px;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.cardEmoji {
+  font-size: 2.2rem;
+}
+
+.cardName {
+  font-size: 0.95rem;
+  color: var(--ink);
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.price {
+  color: var(--primary-dark);
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.addBtn {
+  width: 100%;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  background: var(--gold);
+  color: var(--primary-dark);
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.addBtn:hover {
+  background: var(--gold-light);
+}
+
+.qtyControl {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+.qtyControl button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qtyControl span {
+  font-weight: 700;
+  min-width: 18px;
+  text-align: center;
+}
+
+.cart {
+  position: sticky;
+  top: 90px;
+  background: var(--bg-soft);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+}
+
+.cartTitle {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.emptyCart {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.cartItems {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.cartRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  border-bottom: 1px dashed #e6dabf;
+  padding-bottom: 6px;
+}
+
+.cartTotal {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+  border-top: 2px solid var(--gold);
+  padding-top: 10px;
+  margin-bottom: 14px;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 13px;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.message {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}

@@ -1,0 +1,118 @@
+.tableWrap {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  margin: 30px auto;
+  cursor: pointer;
+}
+
+.chair {
+  position: absolute;
+  width: 30px;
+  height: 18px;
+  background: linear-gradient(180deg, #7a5230, #5b3b21);
+  border-radius: 5px;
+  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.25);
+}
+
+.chairTop {
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.chairBottom {
+  bottom: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.chairLeft {
+  left: -16px;
+  top: 50%;
+  width: 18px;
+  height: 30px;
+  transform: translateY(-50%);
+}
+.chairRight {
+  right: -16px;
+  top: 50%;
+  width: 18px;
+  height: 30px;
+  transform: translateY(-50%);
+}
+
+.table {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 4px solid rgba(255, 255, 255, 0.6);
+}
+
+.tableWrap:hover .table {
+  transform: scale(1.05) translateY(-3px);
+}
+
+.free {
+  background: radial-gradient(circle at 35% 30%, #ffffff, #e9f7ec 70%);
+  box-shadow: 0 10px 24px rgba(47, 158, 68, 0.25), 0 0 0 6px rgba(47, 158, 68, 0.08);
+}
+
+.occupied {
+  background: radial-gradient(circle at 35% 30%, #fff5f5, #fde3e3 70%);
+  box-shadow: 0 10px 24px rgba(217, 54, 74, 0.3), 0 0 0 6px rgba(217, 54, 74, 0.1);
+}
+
+.tableIcon {
+  font-size: 1.8rem;
+}
+
+.tableNumber {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 12px;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.badgeFree {
+  background: rgba(47, 158, 68, 0.15);
+  color: var(--success);
+}
+
+.badgeBusy {
+  background: rgba(217, 54, 74, 0.15);
+  color: var(--danger);
+  animation: pulse 1.8s infinite;
+}
+
+.total {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+@media (max-width: 480px) {
+  .tableWrap {
+    width: 150px;
+    height: 150px;
+    margin: 24px auto;
+  }
+}
